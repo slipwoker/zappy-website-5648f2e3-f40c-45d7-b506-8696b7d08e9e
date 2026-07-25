@@ -1,0 +1,109 @@
+# SHE VANGUARD — Generative Engine Optimization Map
+
+> SHE VANGUARD is a premium digital marketplace designed for women and creatives, offering Canva templates and digital products in a soft luxury aesthetic. The brand blends the community-driven discovery of Etsy, the creator-focused catalog of Creative Market, and the seamless selling experience of Gumroad. The visual identity is rooted in femininity and elegance — featuring a sophisticated palette of black, purple, lavender, and white — evoking a sense of empowerment, refinement, and modern luxury. The platform is built mobile-first with fast-loading performance as a core priority.
+
+---
+
+## Pages
+
+### Home
+https://she-vanguard-5648f2e3.zappy5.app
+Step into SHE VANGUARD, the luxury digital marketplace for women and creatives. Shop elegant Canva templates and digital goods crafted in soft lavender and black tones. Start exploring today.
+
+### Creator Benefits
+https://she-vanguard-5648f2e3.zappy5.app/creator-benefits
+Join SHE VANGUARD and turn your creativity into income. Enjoy creator-first tools, instant payouts, and a stunning storefront built for digital downloads. Claim your spot now.
+
+### How It Works
+https://she-vanguard-5648f2e3.zappy5.app/how-it-works
+From upload to sale in minutes. Learn how SHE VANGUARD&#39;s mobile-first, fast-loading platform makes selling and buying digital products effortless for creatives and shoppers alike.
+
+### About
+https://she-vanguard-5648f2e3.zappy5.app/about
+SHE VANGUARD fuses femininity, luxury, and innovation into a digital marketplace where women-led creativity thrives. Discover our story of elegance and empowerment.
+
+### Contact
+https://she-vanguard-5648f2e3.zappy5.app/contact
+Have questions or want to collaborate? Reach out to SHE VANGUARD, the premium digital marketplace for elegant Canva templates and creator resources. We&#39;d love to hear from you.
+
+### Products
+https://she-vanguard-5648f2e3.zappy5.app/products
+Our Products - SHE VANGUARD
+
+### Cart
+https://she-vanguard-5648f2e3.zappy5.app/cart
+Your Cart
+
+### Checkout
+https://she-vanguard-5648f2e3.zappy5.app/checkout
+Checkout
+
+### Login
+https://she-vanguard-5648f2e3.zappy5.app/login
+Customer Login
+
+### Account
+https://she-vanguard-5648f2e3.zappy5.app/account
+My Account
+
+### Order Success
+https://she-vanguard-5648f2e3.zappy5.app/order-success
+Thank you for your order
+
+### Product Detail
+https://she-vanguard-5648f2e3.zappy5.app/product/:slug
+Product Details - SHE VANGUARD
+
+### Category
+https://she-vanguard-5648f2e3.zappy5.app/category/:slug
+Products - SHE VANGUARD
+
+### Thank You - Message Received | SHE VANGUARD
+https://she-vanguard-5648f2e3.zappy5.app/thank-you
+Thank you for contacting SHE VANGUARD. Your message regarding our ecommerce platforms for digital products has been received. We will be in touch shortly.
+
+## Legal & Policy
+
+### Privacy Policy
+https://she-vanguard-5648f2e3.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://she-vanguard-5648f2e3.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://she-vanguard-5648f2e3.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About SHE VANGUARD
+SHE VANGUARD is a premium digital marketplace designed for women and creatives, offering Canva templates and digital products in a soft luxury aesthetic. The brand blends the community-driven discovery of Etsy, the creator-focused catalog of Creative Market, and the seamless selling experience of Gumroad. The visual identity is rooted in femininity and elegance — featuring a sophisticated palette of black, purple, lavender, and white — evoking a sense of empowerment, refinement, and modern luxury. The platform is built mobile-first with fast-loading performance as a core priority.
+
+## Target Audience
+- Women entrepreneurs, creatives, and digital product buyers seeking premium feminine design resources
+- Women Entrepreneurs & Creatives
+- Digital Product Creators
+- Social Media Influencers
+
+## Industry
+E-commerce / Digital Products
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://she-vanguard-5648f2e3.zappy5.app/sitemap.xml
+- Robots: https://she-vanguard-5648f2e3.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://she-vanguard-5648f2e3.zappy5.app/llms-full.txt
+- Products (JSON): https://she-vanguard-5648f2e3.zappy5.app/products.json
+- Products (Google Merchant RSS): https://she-vanguard-5648f2e3.zappy5.app/product-feed.xml
